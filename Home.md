@@ -14,14 +14,13 @@ MIT
 
 팀원
 ====
-
-[하지수](https://jeesooha.github.io/)로봇공학과13 
+[김대한](http://KimDaehan.github.io) 신문방송09
 
 [임주희](http://jssngg.github.io) 컴퓨터공학과16 
 
 [조우진](https://woojin-jo.github.io/) 경제학부12
 
-[김대한](http://KimDaehan.github.io) 신문방송09
+[하지수](https://jeesooha.github.io/)로봇공학과13 
 
 [황순근](http://zoowx321.github.io/) 로봇공학과13
 
