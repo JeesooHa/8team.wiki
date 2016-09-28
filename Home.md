@@ -20,7 +20,7 @@ MIT
 
 [조우진](https://woojin-jo.github.io/) 경제학부12
 
-[하지수](https://jeesooha.github.io/)로봇공학과13 
+[하지수](https://jeesooha.github.io/) 로봇공학과13 
 
 [황순근](http://zoowx321.github.io/) 로봇공학과13
 
