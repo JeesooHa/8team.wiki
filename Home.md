@@ -15,7 +15,7 @@ MIT
 팀원
 ====
 
-[하지수] {https://jeesooha.github.io/} 로봇공학과13 
+하지수{https://jeesooha.github.io/} 로봇공학과13 
 임주희 컴퓨터공학과16 http://jssngg.github.io
 조우진 경제학부12 https://woojin-jo.github.io/
 김대한 신문방송09 http://KimDaehan.github.io
