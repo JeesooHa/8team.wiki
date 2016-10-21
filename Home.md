@@ -14,7 +14,7 @@ MIT
 
 팀원
 ====
-[김대한](http://KimDaehan.github.io) 신문방송학과09
+[김대한](http://KimDaehan.github.io) 신문방송학과09 
 
 [임주희](http://jssngg.github.io) 컴퓨터공학과16 
 
