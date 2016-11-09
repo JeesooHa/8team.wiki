@@ -8,7 +8,7 @@ Welcome to the 8team wiki!
 ===
 JAVA
 
-라이센스
+[라이센스](https://github.com/JeesooHa/8team/blob/master/LICENSE)
 =======
 MIT
 
